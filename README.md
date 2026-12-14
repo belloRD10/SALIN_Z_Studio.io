@@ -1,4 +1,4 @@
-# SALIN-Z Studio v0.2
+# SALIN-Z Studio
 
 A browser-based educational programming language IDE with a dedicated JavaScript lexer, parser, AST interpreter, diagnostics, and educational virtual instruction representation.
 
